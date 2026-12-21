@@ -26,7 +26,7 @@ An end-to-end Business Intelligence and database analytics project built on the 
 ![Attrition Drivers](Attrition%20Drivers.png)
 
 ### Compensation & Demographics
-![Compensation & Demographics](assets/compensation_demographics.png)
+![Compensation & Demographics](Compensation%20&%20Demographics.png)
 
 ### Data Model
 ![Data Model](data_model.png)
