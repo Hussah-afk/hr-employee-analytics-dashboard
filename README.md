@@ -20,13 +20,13 @@ An end-to-end Business Intelligence and database analytics project built on the 
 
 ## Dashboard Previews
 ### Executive Overview
-![Executive Overview](assets/overview.png)
+![Executive Overview](overview.png)
 
 ### Attrition Drivers
-![Attrition Drivers](assets/attrition_drivers.png)
+![Attrition Drivers](Attrition%20Drivers.png)
 
 ### Compensation & Demographics
 ![Compensation & Demographics](assets/compensation_demographics.png)
 
 ### Data Model
-![Data Model](assets/data_model.png)
+![Data Model](data_model.png)
